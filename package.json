@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "A full-stack **E-commerce Web Application** that allows users to browse products, manage carts, place orders, and make secure online payments. This project is designed with a scalable architecture and real-world features commonly used in production systems.",
+  "homepage": "https://github.com/codepriyanshu2004/Ecommerce#readme",
+  "bugs": {
+    "url": "https://github.com/codepriyanshu2004/Ecommerce/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codepriyanshu2004/Ecommerce.git"
+  },
+  "license": "ISC",
+  "author": "priyanshu",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"nodemon server.js"
+
+  },
+  "devDependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.6",
+    "nodemon": "^3.1.11"
+  }
+}
